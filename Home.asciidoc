@@ -1,0 +1,16 @@
+
+***
+Welcome to the hello wiki!
+1. 
+.python.py
+[source,python]
+----
+# i just wrote a comment in python
+# and maybe one more
+----делителей с четырьмя (////). Пример блок комментария ниже:
+
+////
+My comment block is here now
+
+It can be multiple paragraphs. Really.
+////
